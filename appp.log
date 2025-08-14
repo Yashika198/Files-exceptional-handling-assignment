@@ -1,0 +1,5 @@
+2025-08-14 04:56:04,767 - DEBUG - This is a DEBUG message — useful for diagnosing problems.
+2025-08-14 04:56:04,768 - INFO - This is an INFO message — general program information.
+2025-08-14 04:56:04,768 - WARNING - This is a WARNING message — something unexpected happened.
+2025-08-14 04:56:04,768 - ERROR - This is an ERROR message — a serious problem occurred.
+2025-08-14 04:56:04,768 - CRITICAL - This is a CRITICAL message — the program may not continue.
